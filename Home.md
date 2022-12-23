@@ -37,6 +37,7 @@ At the moment, BBS has following features:
     * Trigger object allows to configure keybind(s) when a player looks at it.
     * Region object allows to configure triggers when a player enters/exits the region. It supports multiple shapes like boxes, cylinders and spheres.
 * States which allows you to store number and strings, which can be used logically in scripts, dialogues and conditions.
+* [Modding](./Modding) using Java.
 * And more, and more to come...
 
 ## Extra information
