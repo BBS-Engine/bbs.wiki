@@ -12,7 +12,7 @@ Following features are know **to be supported**:
 
 ## Installation
 
-Download this [plugin](https://raw.githubusercontent.com/mchorse/bbs/master/bbs_plugin.js) (by saving as). In Blockbench, click `File > Plugins`, click the first icon that looks like 📄 near ☁ icon. Pick the downloaded `.js` file, and the plugin should appear in the installed list.
+Download this [plugin](https://raw.githubusercontent.com/mchorse/bbs/master/bbs_exporter.js) (by saving as). In Blockbench, click `File > Plugins`, click the first icon that looks like 📄 near ☁ icon. Pick the downloaded `.js` file, and the plugin should appear in the installed list.
 
 ## Exporting
 
