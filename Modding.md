@@ -21,7 +21,7 @@ That should do it.
 To launch BBS with IntelliJ (I don't know how to do it with Eclipse or other IDE), you need to setup a run configuration. Which you can do by:
 
 1. Copy the file `Run_configuration.xml` into `.idea/runConfigurations`. 
-2. Click on the bar next to the green hammer 🔨 icon.
+2. Open "Edit configurations..." menu (it's hidden in the bar next to ▶ icon).
 3. Select `Sample mod` under **Run Configurations**.
 
 After that, you should be able to launch BBS with the sample mod installed. You would see `sample-mod` in the **Loading mods** list.
