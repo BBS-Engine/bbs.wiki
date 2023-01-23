@@ -36,6 +36,6 @@ After that, you should be able to launch BBS with the sample mod installed. You 
 
 ## What's next?
 
-There is no documentation for BBS yet, so you can either explore the source by looking into `launcher.jar` with built-in decompiler (a good place to start is by looking up `mchorse.app.Game` and `mchorse.app.GameEngine` classes). Alternatively, join BBS' dedicated [Discord server](https://discord.gg/N7ZZyNd4UC) and feel free to ask for pointers in #engine-modding channel. Keep in mind that **intermediate** Java understand is **expected**.
+There is no documentation for BBS yet, so you can either explore the source by looking into `launcher.jar` with built-in decompiler (a good place to start is by looking up `mchorse.app.Game` and `mchorse.app.GameEngine` classes). Alternatively, join BBS' dedicated [Discord server](https://discord.gg/N7ZZyNd4UC) and feel free to ask for pointers in #engine-modding channel. Keep in mind that **intermediate Java understanding** is **expected**.
 
 Have fun modding! 😉 
