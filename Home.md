@@ -70,6 +70,8 @@ At the moment, **BBS** is written in `Java 8` using `LWJGL3` (OpenGL `3.3`) with
 If you would like to check out the development progress:
 
 * [Discord server](https://discord.gg/N7ZZyNd4UC) dedicated to **BBS**.
-* [YouTube playlist](https://www.youtube.com/playlist?list=PLLnllO8nnzE_DADDQYB-6938mzostb7PC) showcasing updates (devlogs).
-* [YouTube playlist](https://www.youtube.com/playlist?list=PLLnllO8nnzE9qdvEqh2OtUh9OzguqtmOD) engine's development streams.
+* **YouTube playlists**:
+    * [BBS clips](https://www.youtube.com/playlist?list=PLLnllO8nnzE95RX5HxG1dbhbVBqv-vBOS) playlist with short clips (under 3 minutes) that showcase new features.
+    * [Devlogs](https://www.youtube.com/playlist?list=PLLnllO8nnzE_DADDQYB-6938mzostb7PC) playlist that showcases updates to BBS.
+    * [Streams](https://www.youtube.com/playlist?list=PLLnllO8nnzE9qdvEqh2OtUh9OzguqtmOD) featuring engine's development.
 * [Twitter thread](https://twitter.com/McHorsy/status/1565019515431305217) showcasing new features.
