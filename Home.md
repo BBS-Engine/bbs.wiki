@@ -22,8 +22,9 @@ At the moment, BBS has following features:
 
 ### World
 
-* **World editor**, which features more than a dozen different features and tools to manipulate blocks in the world.
 * **Tile set editor**, which allows you to add, change and remove block models which can be used in the world editor (and scripts).
+* **World editor**, which features more than a dozen different features and tools to manipulate blocks in the world.
+* **World manager**, which allows to manage multiple worlds and their storage format.
 * **World objects** that are part of the world but they are not entities nor blocks:
     * **Prop** object allows you to place a form as a static prop.
     * **Trigger** object allows you to configure triggerable hotkeys when a player looks at it.
@@ -34,7 +35,7 @@ At the moment, BBS has following features:
 * **Condition** system, which allows you to configure a condition under which something happens.
 * **Crafting** (or rather exchange) system which allow you to setup an exchange (like vendors).
 * **Dialogue** system (powered by nodes) allowing you to create complicated dialogues with **crafting** and **quests** integrations.
-* **JavaScript** scripting (including an API for basic GUI creation) including a basic text editor and in-game documentation.
+* **JavaScript** scripting (including an API for basic GUI creation) including a basic text editor and in-game documentation. A **REPL** (Read-Eval-Print-Loop) panel is included, which allowing you to quickly test scripts.
 * **Quests** and **quest chains** which allow you to create goal oriented gameplay.
 * **Trigger** system, which allows you to attach a response to events. It also includes **global triggers** (that fire when something happens globally), and **hotkey triggers** (that fire whenever player pressed a certain key).
 * **States**, which allow you to store number and strings, which can be used logically in scripts, dialogues and conditions.
@@ -48,7 +49,7 @@ At the moment, BBS has following features:
 ### Cosmetic
 
 * **Font editor**, which allows creating or modifying bitmap fonts and integrating emojis into the dialogues, quests and crafting.
-* **Form** system which allows you to define an appearance for props, entities, dialogue entries, etc.
+* **Form** system which allows you to define an appearance for props, entities, dialogue entries, etc. Following forms are present: `billboard` (a quad that renders a texture), `label` (text display), `model` (Blockbench or MagicaVoxel models), `particle` (particle effect), `block` (a single block from **tile set** editor), and `structure` (saved structure with **world editor**)
 * **HUD scenes** allowing embedding custom elements on top of HUD.
 * Import of animated [Blockbench](https://www.blockbench.net/) models (which support math expressions, and 4.0+ meshes).
 * Import of static (but posable) [MagicaVoxel](https://ephtracy.github.io/) models.
@@ -58,16 +59,17 @@ At the moment, BBS has following features:
 
 * **File system watcher**, which automatically reloads resources within `./game/assets/` whenever they were changed externally (models were re-exported, textures were edited in external raster editor, etc.).
 * [Modding](./Modding) BBS using Java (powered by [Fabric Loader](https://fabricmc.net/wiki/documentation:fabric_loader)).
+* In-game basic **texture editor**, which allows you to edit textures without launching GIMP/PhotoShop. Along side it comes **texture manager** panel which shows all of the textures are currently loaded by **BBS**, and allows you to edit them using the basic **texture editor**.
 
 And much more to come...
 
 ## Extra information
 
-At the moment, BBS is written in **Java 8** using **LWJGL3** (OpenGL **3.3**) with a couple of dependencies (JOML and greenrobot's EventBus), so it's pretty lightweight.
+At the moment, **BBS** is written in `Java 8` using `LWJGL3` (OpenGL `3.3`) with several dependencies (main ones are `JOML`, greenrobot's `EventBus`, and `Fabric Loader`), so it's pretty lightweight.
 
 If you would like to check out the development progress:
 
-* [Discord server](https://discord.gg/N7ZZyNd4UC) dedicated to BBS.
+* [Discord server](https://discord.gg/N7ZZyNd4UC) dedicated to **BBS**.
 * [YouTube playlist](https://www.youtube.com/playlist?list=PLLnllO8nnzE_DADDQYB-6938mzostb7PC) showcasing updates (devlogs).
 * [YouTube playlist](https://www.youtube.com/playlist?list=PLLnllO8nnzE9qdvEqh2OtUh9OzguqtmOD) engine's development streams.
 * [Twitter thread](https://twitter.com/McHorsy/status/1565019515431305217) showcasing new features.
