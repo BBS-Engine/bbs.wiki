@@ -29,6 +29,8 @@ At the moment, BBS has following features:
     * **Prop** object allows you to place a form as a static prop.
     * **Trigger** object allows you to configure triggerable hotkeys when a player looks at it.
     * **Region** object allows you to configure triggers when a player enters/exits the region. It supports multiple shapes like boxes, cylinders and spheres.
+    * **Camera** object allows you to setup a camera that will be rendering whatever it captures to a texture.
+* **World settings** allow to change (at the moment) skybox image or adjust the sky gradient per world.
 
 ### Gameplay
 
@@ -49,7 +51,14 @@ At the moment, BBS has following features:
 ### Cosmetic
 
 * **Font editor**, which allows creating or modifying bitmap fonts and integrating emojis into the dialogues, quests and crafting.
-* **Form** system which allows you to define an appearance for props, entities, dialogue entries, etc. Following forms are present: `billboard` (a quad that renders a texture), `label` (text display), `model` (Blockbench or MagicaVoxel models), `particle` (particle effect), `block` (a single block from **tile set** editor), and `structure` (saved structure with **world editor**)
+* **Form** system which allows you to define an appearance for props, entities, dialogue entries, etc. Following forms are present: 
+    * **Billboard** form renders a quad that displays a texture,
+    * **Label** form displays text with BBS' or custom bitmap font.
+    * **Model** renders and animates Blockbench or MagicaVoxel models.
+    * **Particle** displays a particle effect. 
+    * **Block** displays a single block from **tile set** editor.
+    * **Structure** displays saved structure with **world editor**.
+    * **Item** displays an item from from **item editor**.
 * **HUD scenes** allowing embedding custom elements on top of HUD.
 * Import of animated [Blockbench](https://www.blockbench.net/) models (which support math expressions, and 4.0+ meshes).
 * Import of static (but posable) [MagicaVoxel](https://ephtracy.github.io/) models.
