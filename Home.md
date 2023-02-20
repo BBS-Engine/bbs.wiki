@@ -52,7 +52,7 @@ At the moment, BBS has following features:
 
 * **Font editor**, which allows creating or modifying bitmap fonts and integrating emojis into the dialogues, quests and crafting.
 * **Form** system which allows you to define an appearance for props, entities, dialogue entries, etc. Following forms are present: 
-    * **Billboard** form renders a quad that displays a texture,
+    * **Billboard** form renders a quad that displays a texture.
     * **Label** form displays text with BBS' or custom bitmap font.
     * **Model** renders and animates Blockbench or MagicaVoxel models.
     * **Particle** displays a particle effect. 
