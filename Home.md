@@ -68,7 +68,8 @@ At the moment, BBS has following features:
 
 * **File system watcher**, which automatically reloads resources within `./game/assets/` whenever they were changed externally (models were re-exported, textures were edited in external raster editor, etc.).
 * [Modding](./Modding) BBS using Java (powered by [Fabric Loader](https://fabricmc.net/wiki/documentation:fabric_loader)).
-* In-game basic **texture editor**, which allows you to edit textures without launching GIMP/PhotoShop. Along side it comes **texture manager** panel which shows all of the textures are currently loaded by **BBS**, and allows you to edit them using the basic **texture editor**.
+* Basic in-app **texture editor**, which allows you to edit textures without launching GIMP/PhotoShop. Along side it comes **texture manager** panel which shows all of the textures are currently loaded by **BBS**, and allows you to edit them using the basic **texture editor**.
+* **Language editor**, which helps translators translate BBS to other languages (as long as the font supports that language's characters) directly in-app.
 
 And much more to come...
 
