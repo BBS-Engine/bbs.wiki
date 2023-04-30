@@ -2,7 +2,7 @@ BBS supports loading Blockbench models by exporting them with a custom plugin.
 
 ## Features
 
-The format that the custom plugin exports supports decent chunk of Blockbench's features. Following known features that **are not supported**: extra animation options (including different loop modes, anim time update, blend weight, etc.), meshes, texture meshes, locators and null objects, and multiple textures per model. 
+The format that the custom plugin exports supports decent chunk of Blockbench's features. Following known features that **are not supported**: extra animation options (including different loop modes, anim time update, blend weight, etc.), texture meshes, locators and null objects, and multiple textures per model (use Texture Stitcher plugin to combine multiple textures into one). 
 
 Following features are know **to be supported**:
 
