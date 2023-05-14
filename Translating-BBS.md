@@ -8,8 +8,7 @@ If your language in the list, you could try suggesting adding font rendering sup
 |--------|------|------|
 |English `en_US`|**Completed**|McHorse|
 |French `fr_FR`|_In progress_|ultimatech|
-|German `de_DE`|_In progress_|meepstertron|
-|Portuguese `pt_BR`|_In progress_|Draacoun, Noozy|
+|Portuguese `pt_BR`|**Completed**|Draacoun, Aloan|
 |Russian `ru_RU`|**Completed**|Kirkus|
 |Ukrainian `uk_UA`|**Completed**|Kirkus|
 
