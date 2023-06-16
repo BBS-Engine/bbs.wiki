@@ -10,7 +10,7 @@ If you have everything, then you can continue reading. If not, then you'll have 
 
 To setup modding environment, follow these steps:
 
-1. Clone/download as ZIP [BBS sample mod](https://github.com/mchorse/bbs-sample-mod) repository. 
+1. Clone/download as ZIP [BBS sample mod](https://github.com/BBS-Engine/bbs-sample-mod) repository. 
 2. Copy `launcher.jar` file from BBS into the sample mod's folder (right next to `build.gradle`).
 3. Open it in an IDE as a gradle project.
 
