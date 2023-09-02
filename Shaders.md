@@ -42,7 +42,7 @@ uniform vec2 u_screen_size;
 uniform vec3 u_prev_camera; 
 // Previous frame's u_projection
 uniform mat4 u_prev_projection; 
-// Previous frame's `u_view`
+// Previous frame's u_view
 uniform mat4 u_prev_view;
 
 // Shadow projection
