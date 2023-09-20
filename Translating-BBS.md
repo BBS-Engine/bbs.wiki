@@ -1,3 +1,7 @@
+**IMPORTANT**: at the moment, **BBS Studio** doesn't support that feature. This is an outdated page when **BBS Studio** was **BBS engine**!
+
+***
+
 If you'd like to translate **BBS** into your own language, here is how you can do it. However, keep in mind that at the moment of writing of this page, font renderer supports characters for following languages: Portuguese, Russian, Ukrainian, French, German, Spanish, Italian, Swedish, Norwegian, Dutch, Danish and Chinese (Simplified and Traditional). 
 
 If your language in the list, you could try suggesting adding font rendering support to me on the [Discord server](https://discord.gg/N7ZZyNd4UC), but I don't promise that I would do it, i.e. some languages need a couple of extra characters added, like Finnish, while others require much more sophisticated approach.
