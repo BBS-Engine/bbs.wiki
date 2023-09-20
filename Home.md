@@ -2,7 +2,7 @@ Welcome to **BBS Studio**'s Wiki!
 
 ## What is BBS Studio engine?
 
-**BBS** is a **work-in-progress** application that for creating voxel-/cubic-like machinimas and animations. Think of it like a dedicated and improved version of [Blockbuster mod](https://www.curseforge.com/minecraft/mc-mods/blockbuster). 
+**BBS Studio** is a **work-in-progress** application that for creating voxel-/cubic-like machinimas and animations. Think of it like a dedicated and improved version of [Blockbuster mod](https://www.curseforge.com/minecraft/mc-mods/blockbuster). 
 
 You can get it either on my [Patreon](https://www.patreon.com/McHorse) (for more information [read this post](https://www.patreon.com/posts/about-bbs-model-89554671)) or by compiling it manually from source code.
 
