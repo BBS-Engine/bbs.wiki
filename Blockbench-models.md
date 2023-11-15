@@ -51,5 +51,9 @@ Following variables can be used within Blockbench's animations:
 |`joystick.r_y`|Right stick's Y position. `-1` is fully up, `0` is in the middle, `1` is fully down.|
 |`joystick.l_trigger`|Left trigger's held state. `-1` is fully released, `1` is fully pressed.|
 |`joystick.r_trigger`|Right trigger's held state. `-1` is fully released, `1` is fully pressed.|
+|`extra1.x`|Horizontal axis of the first extra mouse controlled animation group.|
+|`extra1.y`|Vertical axis of the first extra mouse controlled animation group.|
+|`extra2.x`|Horizontal axis of the second extra mouse controlled animation group.|
+|`extra2.y`|Vertical axis of the second extra mouse controlled animation group.|
 
 Joystick variables were only tested on Xbox game controller. Values may differ on other game controllers. You can test out the values by pressing F3 and seeing how values change when you move around sticks and triggers.
